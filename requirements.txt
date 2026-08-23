@@ -1,0 +1,25 @@
+# Requirements for Nemotron 3.5 Lightning + prisma.cpp Windows GPU/CPU offload
+# ----------------------------------------------------------------
+
+# Core dependencies
+transformers>=5.15.1
+torch>=2.13.0
+accelerate>=0.27.0
+
+# Quantization & conversion
+optimum>=0.2.7
+# Note: optimum.quanto has limited support for MoE custom quantization_config
+# Model-specific quantization may require manual config remapping
+
+# Optional: llama.cpp / prisma.cpp (Windows)
+# llama-cpp-python requires CUDA GPU for full functionality
+# On CPU-only: pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124
+# NOTE: In this environment, llama_cpp DLL (llama.dll) is missing - needs CUDA build
+
+# Platform-specific
+# Windows: test_model.py, run.py, run.bat scripts work with above deps
+# For prisma.cpp offload: requires NVIDIA GPU + CUDA toolchain
+
+# Development/Testing
+# pytest for test scripts
+# python-dotenv for environment config (if needed)
