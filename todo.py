@@ -1,0 +1,1 @@
+import os; f=open(r" C:\\\\Users\\\\lucas\\\\Documents\\\\nemotron-3.5-lightning\\\\TODO.md\,\w\,encoding=\utf8\);f.write(\# test\\n\);f.close();print(\ok\)
